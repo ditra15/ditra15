@@ -1,0 +1,519 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #1a73e8, #0d47a1);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 1.6em;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: center;
+  background: #e3f2fd;
+  padding: 10px;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #0d47a1;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #1a73e8;
+}
+
+/* CONTAINER */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.card.large {
+  grid-column: span 2;
+}
+
+.card.medium {
+  grid-column: span 1;
+}
+
+h2 {
+  font-size: 1.2em;
+  color: #0d47a1;
+  margin-bottom: 15px;
+}
+
+/* STATS */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.stat {
+  background: #f1f8ff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 0.9em;
+  margin-bottom: 8px;
+}
+
+.value {
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+.status {
+  margin-top: 5px;
+  font-size: 0.85em;
+  font-weight: bold;
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 8px;
+}
+
+.positif { background: #c8e6c9; color: #256029; }
+.negatif { background: #ffcdd2; color: #b71c1c; }
+.stabil  { background: #fff9c4; color: #795548; }
+
+/* SECTOR */
+.sector-list {
+  list-style: none;
+}
+
+.sector-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ccc;
+}
+
+/* MARKET */
+.market p {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* BUDGET */
+.budget {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.budget div {
+  flex: 1;
+  background: #f9fbfd;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+/* UMKM */
+.card p {
+  margin: 8px 0;
+}
+
+/* NEWS */
+.news {
+  list-style: none;
+}
+
+.news li {
+  margin: 8px 0;
+  padding-left: 5px;
+  border-left: 4px solid #1a73e8;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background: #0d47a1;
+  color: white;
+  padding: 15px;
+  font-size: 0.9em;
+  margin-top: 20px;
+}
+/* ====== Tambahan Style Elegan ====== */
+
+/* Background gradient elegan */
+body {
+  background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Animasi background */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Card dengan efek glassmorphism */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 25px;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Judul lebih elegan */
+.title {
+  font-size: 1.2em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #ffdd57;
+}
+
+/* Nilai utama lebih tegas */
+.value {
+  font-size: 2.2em;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #ffffff;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
+
+/* Status dengan badge modern */
+.status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.85em;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.good {
+  background: rgba(72, 187, 120, 0.3);
+  border: 1px solid #48bb78;
+  color: #c6f6d5;
+}
+
+.moderate {
+  background: rgba(237, 173, 62, 0.3);
+  border: 1px solid #ed8936;
+  color: #fefcbf;
+}
+
+.bad {
+  background: rgba(229, 62, 62, 0.3);
+  border: 1px solid #e53e3e;
+  color: #fed7d7;
+}
+
+/* Header dan footer */
+header {
+  background: transparent;
+  font-size: 2em;
+  font-weight: bold;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0px 0px 15px rgba(0,0,0,0.6);
+}
+
+footer {
+  background: transparent;
+  padding: 15px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #fff;
+  opacity: 0.8;
+}
+/* ====== Tambahan Style Dark Elegan ====== */
+
+/* Background dark dengan gradient halus */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Animasi background */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Card dengan efek glass dark */
+.card {
+  background: rgba(20, 20, 20, 0.85);
+  border-radius: 18px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  color: #eaeaea;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* Judul card */
+.title {
+  font-size: 1.2em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #4dd0e1;  /* biru elegan */
+}
+
+/* Nilai utama */
+.value {
+  font-size: 2.2em;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #ffffff;
+  text-shadow: 0px 0px 8px rgba(77, 208, 225, 0.4);
+}
+
+/* Status badge */
+.status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.85em;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.good {
+  background: rgba(56, 161, 105, 0.25);
+  border: 1px solid #38a169;
+  color: #9ae6b4;
+}
+
+.moderate {
+  background: rgba(237, 137, 54, 0.25);
+  border: 1px solid #ed8936;
+  color: #fbd38d;
+}
+
+.bad {
+  background: rgba(229, 62, 62, 0.25);
+  border: 1px solid #e53e3e;
+  color: #feb2b2;
+}
+
+/* Header dan footer */
+header {
+  background: transparent;
+  font-size: 2em;
+  font-weight: bold;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0px 0px 20px rgba(0,0,0,0.9);
+}
+
+footer {
+  background: transparent;
+  padding: 15px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #aaa;
+  opacity: 0.8;
+}
+/* ====== Style Cerah Elegan ====== */
+
+/* Background cerah dengan gradient lembut */
+body {
+  background: linear-gradient(135deg, #e0f7fa, #f1f8ff, #ffffff);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+  color: #333;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Animasi background */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Card dengan efek soft shadow */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+  padding: 25px;
+  color: #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Judul card */
+.title {
+  font-size: 1.2em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1976d2; /* biru elegan */
+}
+
+/* Nilai utama */
+.value {
+  font-size: 2.2em;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #111;
+  text-shadow: 0px 0px 6px rgba(25, 118, 210, 0.15);
+}
+
+/* Status badge */
+.status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.85em;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.good {
+  background: #e8f5e9;
+  border: 1px solid #4caf50;
+  color: #388e3c;
+}
+
+.moderate {
+  background: #fff8e1;
+  border: 1px solid #ffb300;
+  color: #f57c00;
+}
+
+.bad {
+  background: #ffebee;
+  border: 1px solid #e53935;
+  color: #c62828;
+}
+
+/* Header dan footer */
+header {
+  background: transparent;
+  font-size: 2em;
+  font-weight: bold;
+  padding: 20px;
+  text-align: center;
+  color: #1976d2;
+  text-shadow: 0px 0px 8px rgba(25, 118, 210, 0.2);
+}
+
+footer {
+  background: transparent;
+  padding: 15px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+  opacity: 0.8;
+}
+/* Umum */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #f9f9f9, #ffffff);
+  color: #333;
+}
+
+/* Header */
+header {
+  background: transparent;
+  padding: 20px;
+  text-align: center;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px; /* jarak antara logo dan teks */
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px; /* jarak antara logo dan teks */
+}
+
+.logo {
+  width: 90px;   /* bisa diganti sesuai kebutuhan */
+  height: auto;
+}
+
+
+
+
+
